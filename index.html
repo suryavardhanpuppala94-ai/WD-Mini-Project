@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Student Information Portal for B.Tech CSE (AI & ML) students">
+  <title>Student Information Portal | Dr. RVR NRI Institute of Technology</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <a class="brand" href="#home">
+     <img src="https://images.shiksha.com/mediadata/images/1778643789php6tCudT.jpeg" alt="Dr. RVR NRI University logo" width="40" height="40">
+      <span>Student Portal</span>
+    </a>
+    <input type="checkbox" id="menu-toggle" class="menu-toggle">
+    <label for="menu-toggle" class="menu-button" aria-label="Open menu">Menu</label>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#profile">Profile</a>
+      <a href="#courses">Courses</a>
+      <a href="#timetable">Timetable</a>
+      <a href="#results">Results</a>
+      <a href="#notices">Notices</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-text">
+        <h1>Everything about your semester, in one place.</h1>
+        <p>Check your profile, courses, timetable, attendance and notices without hunting through notice boards and WhatsApp groups.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#profile">View my profile</a>
+          <a class="btn btn-ghost" href="#notices">Read notices</a>
+        </div>
+      </div>
+     <img class="hero-image" src="https://images.shiksha.com/mediadata/images/1778643802phpeM6lRm_1280x960.jpg" alt="Dr. RVR NRI University campus" width="480" height="320">
+    </section>
+
+    <section class="summary" aria-label="Quick summary">
+      <div><strong>6</strong><span>Subjects this semester</span></div>
+      <div><strong>82%</strong><span>Overall attendance</span></div>
+      <div><strong>3</strong><span>New notices</span></div>
+      <div><strong>14 Dec</strong><span>Next lab exam</span></div>
+    </section>
+
+    <section id="profile" class="section">
+      <h2>Student profile</h2>
+      <article class="profile-card">
+        <div class="avatar" aria-hidden="true">PN</div>
+        <dl>
+          <dt>Name</dt><dd>Puppala Naga Surya Vardhan</dd>
+          <dt>Roll number</dt><dd>26001003</dd>
+          <dt>Programme</dt><dd>B.Tech, I Semester</dd>
+          <dt>Branch</dt><dd>CSE (AI &amp; ML)</dd>
+          <dt>School</dt><dd>School of Computing and Intelligent Systems</dd>
+          <dt>Institute</dt><dd>Dr. RVR NRI Institute of Technology</dd>
+        </dl>
+      </article>
+    </section>
+
+    <section id="courses" class="section alt">
+      <h2>Courses and attendance</h2>
+      <div class="table-wrap">
+        <table>
+          <caption>Semester I subjects</caption>
+          <thead>
+            <tr><th scope="col">Code</th><th scope="col">Subject</th><th scope="col">Credits</th><th scope="col">Attendance</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>CSM101</td><td>Programming in Python</td><td>4</td><td><span class="bar"><i style="width:88%"></i></span> 88%</td></tr>
+            <tr><td>CSM102</td><td>Web Development</td><td>3</td><td><span class="bar"><i style="width:92%"></i></span> 92%</td></tr>
+            <tr><td>MAT101</td><td>Engineering Mathematics</td><td>4</td><td><span class="bar"><i style="width:76%"></i></span> 76%</td></tr>
+            <tr><td>PHY101</td><td>Engineering Physics</td><td>3</td><td><span class="bar"><i style="width:80%"></i></span> 80%</td></tr>
+            <tr><td>ENG101</td><td>Communication Skills</td><td>2</td><td><span class="bar"><i style="width:84%"></i></span> 84%</td></tr>
+            <tr><td>CSM103</td><td>Problem Solving Lab</td><td>2</td><td><span class="bar"><i style="width:72%"></i></span> 72%</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">Sample data for demonstration. Attendance below 75% needs attention.</p>
+    </section>
+
+    <section id="timetable" class="section">
+      <h2>Weekly timetable</h2>
+      <div class="table-wrap">
+        <table class="timetable">
+          <thead>
+            <tr><th scope="col">Day</th><th scope="col">9:00 – 10:00</th><th scope="col">10:00 – 11:00</th><th scope="col">11:15 – 12:15</th><th scope="col">1:30 – 4:30</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Mon</th><td>Python</td><td>Maths</td><td>Physics</td><td>Python Lab</td></tr>
+            <tr><th scope="row">Tue</th><td>Web Dev</td><td>Python</td><td>Communication</td><td>Web Dev Lab</td></tr>
+            <tr><th scope="row">Wed</th><td>Maths</td><td>Physics</td><td>Web Dev</td><td>Problem Solving Lab</td></tr>
+            <tr><th scope="row">Thu</th><td>Python</td><td>Communication</td><td>Maths</td><td>Physics Lab</td></tr>
+            <tr><th scope="row">Fri</th><td>Web Dev</td><td>Maths</td><td>Python</td><td>Mentoring</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="results" class="section alt">
+      <h2>Internal marks</h2>
+      <div class="cards">
+        <article class="card"><h3>Python</h3><p class="score">26 / 30</p><p>Mid-term 1</p></article>
+        <article class="card"><h3>Mathematics</h3><p class="score">22 / 30</p><p>Mid-term 1</p></article>
+        <article class="card"><h3>Physics</h3><p class="score">24 / 30</p><p>Mid-term 1</p></article>
+        <article class="card"><h3>Web Development</h3><p class="score">9 / 10</p><p>Assignment 1</p></article>
+      </div>
+    </section>
+
+    <section id="notices" class="section">
+      <h2>Notices</h2>
+      <ul class="notice-list">
+        <li><time datetime="2026-12-04">4 Dec</time><div><h3>Web Development mini project</h3><p>Upload index.html, style.css, images, screenshots and the documentation PDF to your public GitHub repository, then submit the link.</p></div></li>
+        <li><time datetime="2026-12-02">2 Dec</time><div><h3>Mid-term 1 marks released</h3><p>Check your internal marks above and report errors to your class mentor.</p></div></li>
+        <li><time datetime="2026-11-28">28 Nov</time><div><h3>Library timings extended</h3><p>The library stays open until 8:00 PM on weekdays during exam preparation.</p></div></li>
+      </ul>
+    </section>
+
+    <section id="contact" class="section alt">
+      <h2>Contact the office</h2>
+      <div class="contact-grid">
+        <div>
+          <p>Questions about marks, attendance or your records? Send a message and the office will reply within two working days.</p>
+          <address>
+            Dr. RVR NRI Institute of Technology<br>
+            Pothavarappadu (V), Agiripalli (M)<br>
+            Eluru District, Andhra Pradesh<br>
+            Phone: 9640334422<br>
+            Email: <a href="mailto:info@nriit.edu.in">info@nriit.edu.in</a>
+          </address>
+        </div>
+        <form action="#" method="post">
+          <label for="name">Full name</label>
+          <input type="text" id="name" name="name" placeholder="Your name" required>
+          <label for="roll">Roll number</label>
+          <input type="text" id="roll" name="roll" placeholder="e.g. 26001003" required>
+          <label for="topic">Topic</label>
+          <select id="topic" name="topic">
+            <option>Attendance</option><option>Marks</option><option>Timetable</option><option>Other</option>
+          </select>
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" placeholder="Describe your question" required></textarea>
+          <button type="submit" class="btn btn-primary">Send message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Student Information Portal &middot; Mini project by Puppala Naga Surya Vardhan (26001003), B.Tech CSE (AI &amp; ML), I Semester</p>
+    <p>School of Computing and Intelligent Systems, Dr. RVR NRI Institute of Technology</p>
+  </footer>
+
+</body>
+</html>
